@@ -3,6 +3,13 @@ pre, pre > code, #content_views {
     user-select: unset !important;
 }
 
+body, html body, html body, html{
+    display: none !important;
+    background: unset !important;
+    background-color: unset !important;
+    background-image: unset !important;
+}
+
 /* 隐藏各类干扰元素（登录复制、广告、工具栏等） */
 #recommendAdBox,
 #toolbarBox,
@@ -11,6 +18,7 @@ pre, pre > code, #content_views {
 .article-lock-overlay,
 .blog-footer-bottom,
 .btn-code-notes::after,
+.d12-ad.csdn-vip-motion--left,
 .hide-preCode-box,
 .opt-box > button,
 .opt-box > div,
@@ -25,7 +33,6 @@ pre, pre > code, #content_views {
 .gitcode-quick-app,
 .swiper-slide-box-remuneration,
 div.hide-article-box,
-div:has(.csdn-side-toolbar),
 div#mainBox::-webkit-scrollbar,
 div#rightAside,
 div#swiper-remuneration-container {
@@ -68,7 +75,6 @@ body {
     margin-top: 40px;
 }
 
-div#mainBox {
-    width: unset !important;
-    overflow-x: unset !important;
+ol.hljs-ln {
+    width: 100vw !important;
 }
